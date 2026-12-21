@@ -1,0 +1,3 @@
+sudo apt install gcc-13-riscv64-linux-gnu
+make clean
+make qemu CC=riscv64-linux-gnu-gcc-13
