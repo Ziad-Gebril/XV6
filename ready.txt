@@ -1,3 +1,5 @@
+sudo apt update
+sudo apt install gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu qemu-system-misc gdb-multiarch
 sudo apt install gcc-13-riscv64-linux-gnu
 make clean
 make qemu CC=riscv64-linux-gnu-gcc-13
