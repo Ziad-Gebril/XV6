@@ -152,7 +152,7 @@ vmprintwalk(pagetable_t pagetable, int level, uint64 va)
     if(pte & PTE_V){
       uint64 va_entry = va | ((uint64)i << (12 + 9 * level));
 
-      printf("..");
+     printf(" ..");
 
       for(int j = 0; j < 2 - level; j++)
         printf(" ..");
